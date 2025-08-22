@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sanmati Alumni Network — Legacy Since 1982</title>
+  <meta name="description" content="Sanmati H.S. School Alumni Network — connecting 100,000+ alumni worldwide since 1982" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container container">
+      <div class="nav-logo"><h2>Sanmati Alumni</h2></div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#timeline">Legacy</a>
+        <a href="#directory">Directory</a>
+        <a href="#events">Events</a>
+        <a href="#register">Register</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero">
+    <div class="hero-overlay">
+      <div class="hero-content fade-in container">
+        <h1 class="hero-title">Sanmati Alumni Network</h1>
+        <p class="hero-subtitle">Since 1982 — A legacy of excellence, leadership & service.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" onclick="scrollToSection('directory')">Browse Alumni</button>
+          <a class="btn btn-secondary" href="#register">Join the Network</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number" id="alumniCount" data-count="100000">0</div>
+            <div class="hero-stat-label">Alumni Worldwide</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="43">0</div>
+            <div class="hero-stat-label">Years of Legacy</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number" data-count="50">0</div>
+            <div class="hero-stat-label">Countries Represented</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Timeline / Legacy -->
+  <section id="timeline" class="timeline-section">
+    <div class="container">
+      <h2 class="section-title">Our Journey Through Time</h2>
+      <div class="timeline">
+        <div class="timeline-item active" data-year="1982">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Foundation (1982)</h3>
+            <p>Sanmati H.S. School founded with the goal of nurturing thoughtful leaders and lifelong learners.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-year="1990s">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Expansion Era (1990s)</h3>
+            <p>New wings, labs and a focus on extracurricular development broadened student opportunities.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-year="2000s">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Digital Age (2000s)</h3>
+            <p>Introduced digital classrooms and partnerships that connected students to global resources.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-year="Today">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Global Network (Today)</h3>
+            <p>100,000+ alumni across the world contributing to industry, education, research and community service.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Directory -->
+  <section id="directory" class="directory-section">
+    <div class="container">
+      <h2 class="section-title">Alumni Directory</h2>
+
+      <div class="directory-controls">
+        <input id="searchInput" class="search-input" placeholder="Search by name, batch, profession, company..." />
+        <div class="filters">
+          <select id="batchFilter" class="filter-select">
+            <option value="">All Batches</option>
+            <option value="2020-2024">2020-2024</option>
+            <option value="2015-2019">2015-2019</option>
+            <option value="2010-2014">2010-2014</option>
+            <option value="2005-2009">2005-2009</option>
+          </select>
+          <select id="professionFilter" class="filter-select">
+            <option value="">All Professions</option>
+            <option value="Engineer">Engineer</option>
+            <option value="Doctor">Doctor</option>
+            <option value="Teacher">Teacher</option>
+            <option value="Entrepreneur">Entrepreneur</option>
+            <option value="Data Scientist">Data Scientist</option>
+            <option value="Designer">Designer</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="alumniGrid" class="alumni-grid">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section class="impact-section">
+    <div class="container">
+      <h2 class="section-title">Impact Program</h2>
+      <div class="impact-grid">
+        <div class="impact-card">
+          <div class="impact-icon">🌐</div>
+          <h3>Network</h3>
+          <p>Connect, mentor and collaborate with professionals across sectors and geographies.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">📚</div>
+          <h3>Learn</h3>
+          <p>Workshops, guest lectures and mentorship programs to upskill recent graduates.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">🚀</div>
+          <h3>Grow</h3>
+          <p>Career support, job board and startup guidance driven by alumni experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spotlight -->
+  <section class="spotlight-section">
+    <div class="container">
+      <h2 class="section-title">Alumni Spotlight</h2>
+      <div class="spotlight-carousel">
+        <div id="spotlightTrack" class="spotlight-track">
+          <div class="spotlight-card">
+            <div class="spotlight-content">
+              <p>"Sanmati gave me the curiosity and courage to start my company — mentorship from teachers made the difference."</p>
+              <div class="spotlight-author">
+                <strong>Rajesh Kumar</strong>
+                <span>Batch 1995 • Founder & CEO, Tech Solutions</span>
+              </div>
+            </div>
+          </div>
+          <div class="spotlight-card">
+            <div class="spotlight-content">
+              <p>"The strong foundation here led me to become a cardiac surgeon and lead outreach clinics globally."</p>
+              <div class="spotlight-author">
+                <strong>Dr. Priya Sharma</strong>
+                <span>Batch 2002 • Cardiac Surgeon</span>
+              </div>
+            </div>
+          </div>
+          <div class="spotlight-card">
+            <div class="spotlight-content">
+              <p>"From science fairs to internships, Sanmati prepared me for research at national labs."</p>
+              <div class="spotlight-author">
+                <strong>Ananya Verma</strong>
+                <span>Batch 2016 • Scientist, ISRO</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="spotlight-nav">
+          <button class="spotlight-btn" onclick="previousSpotlight()">‹</button>
+          <button class="spotlight-btn" onclick="nextSpotlight()">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" class="events-section">
+    <div class="container">
+      <h2 class="section-title">Events & Reunions</h2>
+      <div class="events-grid">
+        <div class="event-card">
+          <div class="event-date"><div class="event-month">Mar</div><div class="event-day">15</div></div>
+          <div class="event-details">
+            <h3>Annual Alumni Meet 2025</h3>
+            <p>Join the all-batch reunion and networking evening at Sanmati campus.</p>
+            <div class="event-location">📍 Sanmati Main Auditorium</div>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date"><div class="event-month">Apr</div><div class="event-day">22</div></div>
+          <div class="event-details">
+            <h3>Career Mentorship Webinar</h3>
+            <p>Industry leaders share actionable career advice for new graduates.</p>
+            <div class="event-location">📍 Online</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principal -->
+  <section class="principal-section">
+    <div class="container">
+      <div class="principal-content">
+        <div class="principal-photo"></div>
+        <div class="principal-message">
+          <h2>Principal’s Message</h2>
+          <p>“Our alumni are ambassadors of Sanmati’s values. Your achievements motivate current students and strengthen our community.”</p>
+          <p><strong>— Mr. Chandrakant Sharma, Principal</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Register (Google Form) -->
+  <section id="register" class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-content">
+        <h2>Alumni Registration</h2>
+        <p>Register to be part of the network — your details will appear in the directory after review.</p>
+
+        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+
+        <!-- Keep your real form action here. DO NOT change unless you have a new form -->
+        <form class="newsletter-form" method="POST" target="hidden_iframe"
+              action="https://docs.google.com/forms/d/e/1FAIpQLSdj3FXgioJMOd_SKaK9t0-_L2YNHR3q6Cr_DjnAnYQm0YOHOg/formResponse"
+              onsubmit="afterRegister()">
+
+          <div class="form-row">
+            <input name="entry.1240751609" type="text" placeholder="Full Name" required />
+            <input name="entry.70010307" type="email" placeholder="Email address" required />
+          </div>
+
+          <div class="form-row">
+            <input name="entry.39672991" type="text" placeholder="Batch (e.g., 2015-2019)" required />
+            <input name="entry.914834842" type="text" placeholder="Profession (e.g., Engineer)" required />
+          </div>
+
+          <div class="form-row">
+            <input name="entry.1738448058" type="text" placeholder="Company / Organization" />
+            <input name="entry.1371089527" type="text" placeholder="Location (City, Country)" />
+          </div>
+
+          <button class="btn btn-secondary" type="submit">Register</button>
+        </form>
+
+        <p class="small-muted">⚡ Your registration is stored securely in Google Sheets and will appear in the directory after submission.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <div class="footer-section">
+        <h3>Sanmati H.S. School</h3>
+        <p>Building futures since 1982</p>
+        <div class="footer-motto">"Live & Let Live"</div>
+      </div>
+
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p>📧 alumni@sanmati.edu.in</p>
+        <p>📞 +91 98765 43210</p>
+        <p>📍 Sanmati Road, Education District</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#directory">Directory</a>
+        <a href="#events">Events</a>
+        <a href="#register">Register</a>
+      </div>
+
+      <div class="footer-section">
+        <h4>Follow</h4>
+        <div class="social-links">
+          <a class="social-link" href="#">Facebook</a>
+          <a class="social-link" href="#">LinkedIn</a>
+          <a class="social-link" href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p>&copy; 1982–2025 Sanmati Alumni Network. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
