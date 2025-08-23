@@ -145,5 +145,43 @@ body { font-family: 'Poppins', sans-serif; color: var(--text); background: var(-
   .footer .footer-content { grid-template-columns: 1fr; text-align:center; }
   .footer a { margin-bottom:8px; }
 }
+/* Hamburger button hidden on desktop */
+.nav-toggle {
+  display: none;
+  font-size: 1.6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text);
+}
+
+/* Mobile nav */
+@media (max-width: 900px) {
+  .nav-toggle { display: block; }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: var(--surface);
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    padding: 12px;
+    width: 200px;
+    text-align: right;
+    animation: fadeIn 0.3s ease forwards;
+  }
+
+  .nav-links.active { display: flex; }
+
+  .nav-links a {
+    padding: 10px;
+    border-radius: 8px;
+    width: 100%;
+  }
+}
+
 
 
